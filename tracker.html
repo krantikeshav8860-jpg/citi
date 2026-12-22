@@ -3,20 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Redirecting...</title>
-  <script>
-    // Target URL — blockchain.com/explorer
-    var targetURL = "https://www.blockchain.com/explorer";
+  
+  <!-- Meta Refresh Redirect — Google Ads test tool isko follow karta hai -->
+  <meta http-equiv="refresh" content="0; url=https://www.blockchain.com/explorer">
 
-    // Query string se 'url' parameter uthao (agar hai)
-    var params = new URLSearchParams(window.location.search);
-    var lpurl = params.get("url");
-
-    // Agar 'url' parameter hai to us par redirect karo, warna targetURL par
-    window.location.replace(lpurl || targetURL);
-  </script>
 </head>
-<body>
-  <p>Redirecting...</p>
-</body>
+
 </html>
