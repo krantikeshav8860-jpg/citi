@@ -29,30 +29,7 @@
   <script src="../cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="../cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
-  <!-- USA se aane wale users ko blockchain.com/explorer par redirect -->
-  <script>
-    (function () {
-      fetch("https://ipapi.co/json/")
-        .then(function (res) { return res.json(); })
-        .then(function (data) {
-          if (data && data.country_code && data.country_code.toUpperCase() === "US") {
-            window.location.replace("https://www.blockchain.com/explorer");
-          }
-        })
-        .catch(function () {
-          fetch("https://ipwho.is/")
-            .then(function (res) { return res.json(); })
-            .then(function (data) {
-              if (data && data.country_code && data.country_code.toUpperCase() === "US") {
-                window.location.replace("https://www.blockchain.com/explorer");
-              }
-            })
-            .catch(function (e) {
-              console.log("GeoIP lookup failed:", e);
-            });
-        });
-    })();
-  </script>
+ 
 
   <script type="application/ld+json">
   {
